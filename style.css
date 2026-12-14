@@ -486,8 +486,15 @@ header.sticky {
 }
 
 @keyframes floatSlow {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
 }
 
 /* About Section */
@@ -663,14 +670,37 @@ header.sticky {
     font-size: 1.45rem;
 }
 
-.html-icon .skill-icon { color: #f97316; }
-.css-icon .skill-icon { color: #38bdf8; }
-.js-icon .skill-icon { color: #facc15; }
-.ts-icon .skill-icon { color: #3b82f6; }
-.angular-icon .skill-icon { color: #ef4444; }
-.bootstrap-icon .skill-icon { color: #a855f7; }
-.git-icon .skill-icon { color: #fb7185; }
-.vscode-icon .skill-icon { color: #60a5fa; }
+.html-icon .skill-icon {
+    color: #f97316;
+}
+
+.css-icon .skill-icon {
+    color: #38bdf8;
+}
+
+.js-icon .skill-icon {
+    color: #facc15;
+}
+
+.ts-icon .skill-icon {
+    color: #3b82f6;
+}
+
+.angular-icon .skill-icon {
+    color: #ef4444;
+}
+
+.bootstrap-icon .skill-icon {
+    color: #a855f7;
+}
+
+.git-icon .skill-icon {
+    color: #fb7185;
+}
+
+.vscode-icon .skill-icon {
+    color: #60a5fa;
+}
 
 .skills-extra-grid {
     display: grid;
@@ -803,7 +833,7 @@ header.sticky {
     margin-bottom: 0.65rem;
 }
 
-.contact-info > p {
+.contact-info>p {
     margin-bottom: 1.75rem;
     font-size: 0.96rem;
 }
